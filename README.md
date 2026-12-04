@@ -20,7 +20,7 @@ You can learn more about me by visiting my site at <a href="https://erinmikailst
 
 <!-- DYNAMIC:START:blog -->
 ### Latest from my blog
-*Last updated: 2026-12-04 15:30 UTC*
+*Last updated: 2026-12-04 22:52 UTC*
 
 - [Building Tutorial Tinder: from idea to deployed Replit demo](https://www.erinmikailstaples.com/building-tutorial-tinder-from-idea-to-deployed-replit-demo/) — Nov 14, 2025
 - [What building a Reactigotchi can teach you about an applications “memory”](https://www.erinmikailstaples.com/what-building-a-reactigotchi-can-teach-you-about-an-applications-memory/) — Nov 05, 2025
@@ -42,18 +42,15 @@ You can learn more about me by visiting my site at <a href="https://erinmikailst
 <!-- DYNAMIC:START:stats -->
 ## 📊 GitHub Activity
 
-**🚀 1004 commits this year** *(+411 private)*
-- Random commit word: **"nurse"** (used 3 times)
-- Most commits in 1 minute: **6**
-- PRs merged: **96** (66.7% success rate)
+**🚀 1020 commits this year** *(+411 private)*
 
 ### 💻 Programming Languages
 ```
-📝 MDX        63% ║███████████████░░░░░░░░░░║
-🌐 HTML       16% ║████░░░░░░░░░░░░░░░░░░░░░║
+📝 MDX        62% ║███████████████░░░░░░░░░░║
+🌐 HTML       15% ║███░░░░░░░░░░░░░░░░░░░░░░║
+🐍 Python      5% ║█░░░░░░░░░░░░░░░░░░░░░░░░║
 🔷 TypeScript  5% ║█░░░░░░░░░░░░░░░░░░░░░░░░║
 📄 Astro       4% ║█░░░░░░░░░░░░░░░░░░░░░░░░║
-🐍 Python      4% ║█░░░░░░░░░░░░░░░░░░░░░░░░║
 🟨 JavaScript  4% ║█░░░░░░░░░░░░░░░░░░░░░░░░║
 ```
 
@@ -68,6 +65,7 @@ You can learn more about me by visiting my site at <a href="https://erinmikailst
 </td><td width='50%' valign='top'>
 
 📝 **[cookbook-search](https://github.com/timescale/cookbook-search)** — 21 commits (3⭐)<br/>
+📝 **[jensen-data](https://github.com/erinmikailstaples/jensen-data)** — 16 commits<br/>
 
 </td></tr></table>
 
