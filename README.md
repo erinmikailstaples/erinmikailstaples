@@ -20,7 +20,7 @@ You can learn more about me by visiting my site at <a href="https://erinmikailst
 
 <!-- DYNAMIC:START:blog -->
 ### Latest from my blog
-*Last updated: 2026-12-18 10:52 UTC*
+*Last updated: 2026-12-18 16:32 UTC*
 
 - [Building Tutorial Tinder: from idea to deployed Replit demo](https://www.erinmikailstaples.com/building-tutorial-tinder-from-idea-to-deployed-replit-demo/) — Nov 14, 2025
 - [What building a Reactigotchi can teach you about an applications “memory”](https://www.erinmikailstaples.com/what-building-a-reactigotchi-can-teach-you-about-an-applications-memory/) — Nov 05, 2025
@@ -43,13 +43,13 @@ You can learn more about me by visiting my site at <a href="https://erinmikailst
 ## 📊 GitHub Activity
 
 **🚀 1023 commits this year** *(+470 private)*
-- Random commit word: **"artefact"** (used 2 times)
+- Random commit word: **"stock"** (used 11 times)
 - Most commits in 1 minute: **6**
 - PRs merged: **95** (62.5% success rate)
 
 ### 💻 Programming Languages
 ```
-📝 MDX        60% ║███████████████░░░░░░░░░░║
+📝 MDX        61% ║███████████████░░░░░░░░░░║
 🌐 HTML       15% ║███░░░░░░░░░░░░░░░░░░░░░░║
 🔷 TypeScript  7% ║█░░░░░░░░░░░░░░░░░░░░░░░░║
 🐍 Python      5% ║█░░░░░░░░░░░░░░░░░░░░░░░░║
